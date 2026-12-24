@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rolefit.app/sitemap.xml
